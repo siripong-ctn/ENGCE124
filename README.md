@@ -1,1 +1,2 @@
-# ENGCE124 - Data Structures and Algorithms
+# ENGCE124
+Data Structures and Algorithms
